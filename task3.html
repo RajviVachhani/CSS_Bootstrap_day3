@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amoeba - Bootstrap Edition</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+        /* Minimal Custom CSS for specific styling not in Bootstrap */
+        body { font-family: 'Roboto', sans-serif !important;}
+        .bg-amoeba-dark { background-color: #4f7f75; }
+        .bg-amoeba-light { background-color: #6daea1; }
+        .hero-icon { font-size: 4rem; }
+        .feature-icon { font-size: 3.5rem; color: #666; }
+        .bg-leaves { 
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+              url('https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+.btn-amoeba {
+    background-color: #6daea1;
+    border: none;
+}
+
+.btn-amoeba:hover {
+    background-color: #4f7f75; 
+    color: white !important;   
+}
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-amoeba-dark sticky-top shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="#">Amoeba</a>
+            
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+    
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav text-uppercase fw-bold" style="font-size: 0.85rem; letter-spacing: 1px;">
+                    <li class="nav-item px-2">
+                        <a class="nav-link" href="#">Home</a>
+                    </li>
+                    <li class="nav-item px-2">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item px-2">
+                        <a class="nav-link" href="#portfolio">Portfolio</a>
+                    </li>
+                    <li class="nav-item px-2">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="text-white text-center py-5" style="background-color: #6daea1;">
+        <div class="container py-5">
+            <div class="mb-3 d-block">
+                <svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" fill="currentColor" class="bi bi-flask" viewBox="0 0 16 16">
+                    <path d="M4.5 0a.5.5 0 0 0 0 1H5v5.36L.503 13.717A1.5 1.5 0 0 0 1.783 16h12.434a1.5 1.5 0 0 0 1.28-2.282L11 6.359V1h.5a.5.5 0 0 0 0-1zM10 2H9a.5.5 0 0 0 0 1h1v1H9a.5.5 0 0 0 0 1h1v1H9a.5.5 0 0 0 0 1h1.22l.61 1H10a.5.5 0 1 0 0 1h1.442l.611 1H11a.5.5 0 1 0 0 1h1.664l.611 1H12a.5.5 0 1 0 0 1h1.886l.758 1.24a.5.5 0 0 1-.427.76H1.783a.5.5 0 0 1-.427-.76l4.57-7.48A.5.5 0 0 0 6 6.5V1h4z"/>
+                  </svg>         
+             </div>
+            
+            <h1 class="display-4 fw-bold mb-3">Welcome to Amoeba</h1>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <p class="lead opacity-75 fs-5">
+                        We are a team of passionate designers and developers dedicated to creating beautiful, functional websites. Our mission is to help brands grow through digital excellence.                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="bg-white py-5">
+        <div class="container py-5">
+            <div class="row g-4 text-center">
+                <div class="col-md-4">
+                    <i class="bi bi-code-slash feature-icon"></i>
+                    <h3 class="h5 fw-bold text-uppercase mt-3">Valid HTML5</h3>
+                    <p class="text-muted small px-3">We are a team of passionate designers and developers dedicated to creating beautiful, functional websites.</p>
+                </div>
+                <div class="col-md-4">
+                    <i class="bi bi-chevron-right feature-icon"></i>
+                    <h3 class="h5 fw-bold text-uppercase mt-3">Responsive</h3>
+                    <p class="text-muted small px-3">Our mission is to help brands grow through digital excellence by ensuring every site works on all devices.</p>
+                </div>
+                <div class="col-md-4">
+                    <i class="bi bi-lightning-charge feature-icon"></i>
+                    <h3 class="h5 fw-bold text-uppercase mt-3">Customizable</h3>
+                    <p class="text-muted small px-3">We tailor every project to your specific needs, combining beautiful design with high-performance code.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-leaves text-white text-center py-5">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <p class="fst-italic fs-5">
+                        "Design is not just what it looks like and feels like. Design is how it works. 
+                    Our goal is to create digital experiences that are as beautiful as they are functional."
+                    </p>
+                    <p class="mt-4 mb-0 fw-bold">— The Amoeba Team <span class="text-info fw-normal">www.site.com</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="about" class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h2 class="fw-bold text-uppercase mb-4">About Our Agency</h2>
+                    <p class="text-muted">We are a team of passionate designers and developers dedicated to creating beautiful, functional websites. Our mission is to help brands grow through digital excellence.</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="bi bi-check2-circle text-success me-2"></i> Modern Design Standards</li>
+                        <li class="mb-2"><i class="bi bi-check2-circle text-success me-2"></i> Responsive for all devices</li>
+                        <li class="mb-2"><i class="bi bi-check2-circle text-success me-2"></i> SEO Optimized structure</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80" class="img-fluid rounded shadow" alt="Office">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="portfolio" class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-uppercase">Our Portfolio</h2>
+                <div class="border-bottom border-3 border-success mx-auto mb-4" style="width: 50px;"></div>
+            </div>
+            
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm text-center">
+                        <div class="ratio ratio-4x3">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=500&q=60" 
+                                 class="card-img-top object-fit-cover" alt="Web Design">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="fw-bold py-2">Web Design</h5>
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm text-center">
+                        <div class="ratio ratio-4x3">
+                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=500&q=60" 
+                                 class="card-img-top object-fit-cover" alt="Development">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="fw-bold py-2">Development</h5>
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm text-center">
+                        <div class="ratio ratio-4x3">
+                            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=500&q=60" 
+                                 class="card-img-top object-fit-cover" alt="Branding">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="fw-bold py-2">Branding</h5>
+                        </div>
+                    </div>
+                </div>
+    
+            </div>
+        </div>
+    </section>
+    
+    <section id="contact" class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-md-8 text-center mb-5">
+                    <h2 class="fw-bold text-uppercase">Get In Touch</h2>
+                    <p class="text-muted">Have a project in mind? Let's talk about it.</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <form action="submit.html">
+                        <div class="mb-3">
+                            <input type="text" class="form-control form-control-lg fs-6" placeholder="Your Name" pattern="^[A-Za-z]+$" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control form-control-lg fs-6" pattern="[a-z0-9.^@\s]+@[a-z^@\s]+\.[.a-z^@\s]+" placeholder="Your Email" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control form-control-lg fs-6" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-amoeba btn-lg w-100 fw-bold py-3 text-white">SEND MESSAGE</button>                   
+                     </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-amoeba-dark text-white text-center py-4">
+        <p class="mb-0 small">&copy; 2026 Amoeba. All Rights Reserved.</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
